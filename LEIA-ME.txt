@@ -1,0 +1,5 @@
+ALADIM GESTÃO PRO — DEMONSTRAÇÃO WEB 1.0
+Abra index.html no navegador ou publique os três arquivos index.html, style.css e app.js na raiz de um repositório GitHub Pages.
+Login demonstrativo: admin / demo123. Não é autenticação segura.
+Dados ficam no localStorage deste navegador; não use dados reais. Não há sincronização, servidor ou SQLite nesta versão.
+Módulos funcionais: painel, clientes, produtos, cores, categorias, fornecedores, PDV, orçamentos, pedidos/histórico e exportação JSON. Demais módulos são placeholders. Não há emissão ou impressão de comprovantes nesta versão.
